@@ -1,0 +1,4 @@
+echo "Student_ID,Name,Maths,Science,English,Total" > student_data.csv
+echo "101,Rahul,85,90,80,255" >> student_data.csv
+echo "102,Priya,90,95,88,273" >> student_data.csv
+echo "103,Amit,75,80,85,240" >> student_data.csv
